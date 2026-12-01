@@ -1294,14 +1294,14 @@ mod tests {
     #[test]
     fn ipv4_and_ipv6_differ() {
         use crate::WireFingerprint;
-        use std::net::{Ipv4Addr, Ipv6Addr};
+        use core::net::{Ipv4Addr, Ipv6Addr};
         assert_ne!(Ipv4Addr::WIRE_FINGERPRINT, Ipv6Addr::WIRE_FINGERPRINT);
     }
 
     #[test]
     fn duration_is_struct_shaped() {
         use crate::WireFingerprint;
-        use std::time::Duration;
+        use core::time::Duration;
         assert_eq!(
             Duration::WIRE_FINGERPRINT,
             <(u64, u32) as WireFingerprint>::WIRE_FINGERPRINT

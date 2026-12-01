@@ -52,7 +52,7 @@ pub trait EioWriter {
     fn eio_flush(&mut self) -> Result<(), Self::Error>;
 }
 
-/// Error returned by [`EioReader::read_exact`]. Mirrors `embedded_io::ReadExactError<E>`.
+/// Error returned by [`EioReader::eio_read_exact`]. Mirrors `embedded_io::ReadExactError<E>`.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum EioReadExactError<E> {

@@ -1,5 +1,5 @@
 //! `embedded-io-async` support - the async counterpart to [`crate::eio`] (sync) and
-//! [`crate::async_io`] (tokio). Mirrors `eio.rs`'s shape, but every method returns
+//! `crate::async_io` (tokio). Mirrors `eio.rs`'s shape, but every method returns
 //! `impl Future<Output = ...>` instead of a bare `Result`, generic over the
 //! [`EioAsyncReader`]/[`EioAsyncWriter`] marker traits defined here rather than bound directly
 //! to `embedded_io_async::Read`/`Write`. Gated on the `embedded-io-async` feature (`src/lib.rs`),

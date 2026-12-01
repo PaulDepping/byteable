@@ -2768,6 +2768,9 @@ mod fingerprint {
         Data(u32),
     }
 
+    // Uses `byteable::io`, so needs `std` (a field-carrying enum otherwise only needs
+    // `embedded-io`).
+    #[cfg(feature = "std")]
     #[test]
     fn discriminant_endianness_changes_the_fingerprint_on_the_field_carrying_derive_path() {
         use byteable::io::WriteValue;

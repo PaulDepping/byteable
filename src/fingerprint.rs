@@ -47,7 +47,7 @@ pub trait WireFingerprint {
 /// parameters alone: a 4-byte integer and a 4-byte float both fold a width of 4, and a
 /// length-prefixed sequence and a two-field struct both fold a nested element hash.
 ///
-/// The numbers in [`FingerprintTag::wire_value`] are the contract, not declaration order -
+/// The numbers in `FingerprintTag::wire_value` are the contract, not declaration order -
 /// see this type's variants for the rules on adding and retiring kinds.
 #[derive(Clone, Copy)]
 pub enum FingerprintTag {
