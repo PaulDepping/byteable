@@ -12,7 +12,7 @@ This crate provides the `#[derive(Byteable)]` macro. You almost certainly want t
 
 ```toml
 [dependencies]
-byteable = "0.37"          # includes #[derive(Byteable)] by default
+byteable = "0.39"          # includes #[derive(Byteable)] by default
 ```
 
 ## What `#[derive(Byteable)]` generates
