@@ -70,4 +70,5 @@ required-features = ["derive", "embedded-io"]
 
 [[bench]]
 name = "benchmarks"
+required-features = ["derive"]
 harness = false
